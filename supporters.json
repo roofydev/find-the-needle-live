@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "supporters": [
     {
       "name": "AlcariusPresents",
@@ -19,6 +19,10 @@
     },
     {
       "name": "IsRainyyy",
+      "tier": 1
+    },
+    {
+      "name": "nomadi_zetroc",
       "tier": 1
     }
   ]
