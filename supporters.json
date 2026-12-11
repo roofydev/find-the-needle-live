@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "supporters": [
     {
       "name": "AlcariusPresents",
@@ -15,6 +15,10 @@
     },
     {
       "name": "HEALPony",
+      "tier": 1
+    },
+    {
+      "name": "Holly Hollister",
       "tier": 1
     },
     {
