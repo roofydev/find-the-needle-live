@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "supporters": [
     {
       "name": "AlcariusPresents",
@@ -31,6 +31,10 @@
     },
     {
       "name": "Kiwi Gurl",
+      "tier": 1
+    },
+    {
+      "name": "K’vNME",
       "tier": 1
     },
     {
